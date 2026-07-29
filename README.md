@@ -1,9 +1,7 @@
 # MedBuddy
 Heart Disease Prediction using Machine Learning
 
-# ============================================================
 # Project structure
-# ============================================================
 
 ```text
 MedBuddy/
