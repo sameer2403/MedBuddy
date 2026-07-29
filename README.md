@@ -2,9 +2,10 @@
 Heart Disease Prediction using Machine Learning
 
 # ============================================================
-# repo structure
+# Project structure
 # ============================================================
 
+```text
 MedBuddy/
 ├── .env                      # Environment variables (not committed)
 ├── .gitignore                # Git ignore configuration
@@ -20,4 +21,5 @@ MedBuddy/
 │   └── app.py                # Streamlit frontend application
 └── notebook_files/
     └── medbuddy_ml_.ipynb    # Jupyter notebook for EDA and model training
+```
 
